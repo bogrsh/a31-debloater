@@ -39,7 +39,7 @@ chmod +x a31.sh
 ./a31.sh
 
 # Or directly:
-sh a31.sh
+bash a31.sh
 ```
 ## Warning
 - Backup your data before proceeding
