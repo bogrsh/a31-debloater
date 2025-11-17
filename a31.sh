@@ -155,8 +155,8 @@ packages=(
 )
 
 for package in "${packages[@]}"; do
-    echo "Отключаем: $package"
+    echo "Disable: $package"
     adb shell pm disable-user --user 0 $package
 done
 
-echo "Готово! Отключено ${#packages[@]} пакетов ¯\_(ツ)_/¯."
+echo "Done! Disabled ${#packages[@]} packages ¯\_(ツ)_/¯."
